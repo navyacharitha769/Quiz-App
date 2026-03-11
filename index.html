@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz App</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 350px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .answer-btn {
+      background: #eee;
+    }
+
+    .answer-btn:hover {
+      background: #ddd;
+    }
+
+    #nextBtn {
+      background: #007bff;
+      color: white;
+    }
+
+    select {
+      padding: 8px;
+      width: 100%;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h2>Quiz App 🎯</h2>
+
+  <!-- Genre Selection -->
+  <div id="startScreen">
+    <select id="genreSelect">
+      <option value="gk">General Knowledge</option>
+      <option value="tech">Technology</option>
+      <option value="movies">Movies</option>
+    </select>
+
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <!-- Quiz Area -->
+  <div id="quizScreen" style="display:none;">
+    <h3 id="question"></h3>
+    <div id="answers"></div>
+    <button id="nextBtn">Next</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
